@@ -26,8 +26,40 @@ Total: $20.50
 Extract the customer name.
 Split the order into an array of items.
 Convert the total price to uppercase (e.g., "TOTAL: $20.50").
+*/
+let sentence1 = "Learning JavaScript is fun!";
+let includesJavaScript = sentence1.includes("JavaScript");
+let positionOfFun = sentence1.indexOf("fun");
+console.log(`Includes "JavaScript": ${includesJavaScript}
+Position of "fun": ${positionOfFun}`);
+let sentence2 = " CODE BOOTCAMP ";
+let transformedString = sentence2.toLowerCase().trim();
+let switchJavaScript = transformedString.replace("BOOTCAMP", "JavaScript");
+console.log(`Transformed String: "${transformedString}"
+Replaced String: "${switchJavaScript}"`);
+let sentence3 = "Coding is fun and educational";
+let wordsArray1 = sentence3.split(" ");
+console.log(`Words Array:`, wordsArray1);
+let word = "Bootcamp";
+let firstCharacter1 = word.charAt(0);
+let extractedCamp = word.slice(word.indexOf("c"));
+console.log(`First Character: "${firstCharacter1}"
+Extracted "camp": "${extractedCamp}"`);
+let customerInfo = `Customer: John Doe
+Order: Apple, Banana, Grape
+Total: $20.50`;
+let customerName = customerInfo.slice(customerInfo.indexOf("J"), customerInfo.indexOf("\n"));
+let orderLine = customerInfo.slice(customerInfo.indexOf("Order: ") + 7, customerInfo.indexOf("\nTotal"));
+let orderItems = orderLine.split(", ");
+let totalLine = customerInfo.slice(customerInfo.indexOf("Total: "));
+let uppercasedTotal = totalLine.toUpperCase();
+console.log(customerName,
+  orderItems,
+  uppercasedTotal);
 
 
+
+/*
 Practice Problem #2
 
 Objective
@@ -69,23 +101,23 @@ Complete the following tasks and assign the results to the specified variables. 
 let inputString = "  Welcome to the Coding Bootcamp! Learn JavaScript today.  ";
 
 // 1. Searching
-let hasJavaScript; // Your code here
-let codingPosition; // Your code here
-let startsWithWelcome; // Your code here
-let endsWithToday; // Your code here
+let hasJavaScript = inputString.includes("JavaScript"); // Your code here
+let codingPosition = inputString.indexOf('Coding'); // Your code here
+let startsWithWelcome = inputString.startsWith("Welcome"); // Your code here
+let endsWithToday = inputString.endsWith("today"); // Your code here
 
 // 2. Transforming
-let lowercaseString; // Your code here
-let uppercaseString; // Your code here
-let trimmedString; // Your code here
-let replacedString; // Your code here
+let lowercaseString = inputString.toLowerCase(); // Your code here
+let uppercaseString = inputString.toUpperCase(); // Your code here
+let trimmedString = inputString.trim(); // Your code here
+let replacedString = inputString.replace("JavaScript","coding"); // Your code here
 
 // 3. Breaking Apart
-let wordsArray; // Your code here
+let wordsArray = inputString.split(" "); // Your code here
 
 // 4. Retrieving
-let firstCharacter; // Your code here
-let extractedBootcamp; // Your code here
+let firstCharacter = trimmedString.charAt(0); // Your code here
+let extractedBootcamp = inputString.slice(inputString.indexOf("Bootcamp"),inputString.indexOf('!')); // Your code here
 
 // Log all results
 console.log({
